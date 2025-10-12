@@ -88,7 +88,7 @@ export function HistoryPanel({ isOpen, width, onToggle }: HistoryPanelProps) {
                   </h3>
                   <p className="text-xs text-muted-foreground mt-1 overflow-hidden text-ellipsis whitespace-nowrap">
                     تم المشاهدة:{" "}
-                    {video.watchedAt.toLocaleDateString("ar-SA", {
+                    {video.watchedAt.toLocaleDateString("ar-LY", {
                       month: "short",
                       day: "numeric",
                       hour: "2-digit",
@@ -111,7 +111,7 @@ export function HistoryPanel({ isOpen, width, onToggle }: HistoryPanelProps) {
                     </h3>
                     <p className="text-sm text-muted-foreground">
                       تم المشاهدة:{" "}
-                      {video.watchedAt.toLocaleDateString("ar-SA", {
+                      {video.watchedAt.toLocaleDateString("ar-LY", {
                         year: "numeric",
                         month: "long",
                         day: "numeric",
